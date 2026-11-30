@@ -1,3 +1,8 @@
 class Solution:
     def runningSum(self, nums: List[int]) -> List[int]:
-        return list(itertools.accumulate(nums))
+        s = 0
+        res = []
+        for i in range(len(nums)):
+                s += nums[i]
+                res.append(s)
+        return res
